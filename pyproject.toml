@@ -1,0 +1,31 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "auto-doc"
+version = "0.1.0"
+description = "Turn a narrated scene script into a documentary video"
+requires-python = ">=3.11"
+dependencies = [
+  "requests>=2.32,<3",
+  "PyYAML>=6.0,<7",
+  "gTTS>=2.5,<3",
+  "edge-tts>=7.2,<8",
+  "piper-tts>=1.2,<2",
+  "PySide6>=6.7,<7",
+  "keyring>=25,<26",
+  "kokoro-onnx>=0.6,<2",
+  "soundfile>=0.12,<1",
+  "numpy>=1.26,<3",
+]
+
+[project.scripts]
+auto_doc = "auto_doc.cli:main"
+auto_doc_gui = "auto_doc.gui:main"
+
+[project.optional-dependencies]
+build = ["pyinstaller>=6,<7"]
+
+[tool.setuptools.packages.find]
+include = ["auto_doc*"]

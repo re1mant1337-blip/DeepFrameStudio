@@ -1,0 +1,11 @@
+requests>=2.32,<3
+PyYAML>=6.0,<7
+gTTS>=2.5,<3
+edge-tts>=7.2,<8
+piper-tts>=1.2,<2
+PySide6>=6.7,<7
+keyring>=25,<26
+kokoro-onnx>=0.6,<2
+soundfile>=0.12,<1
+numpy>=1.26,<3
+pyinstaller>=6,<7

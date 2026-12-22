@@ -1,0 +1,11 @@
+config.yaml
+youtube_token.json
+*.mp3
+*.wav
+*.mp4
+.cache/
+.work/
+work/
+release/
+__pycache__/
+.venv/

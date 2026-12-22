@@ -1,0 +1,8 @@
+# Local DeepFrame Studio settings. Copy to config.yaml before running.
+output_dir: "output"
+pixabay_api_key: ""
+voice:
+  engine: "edge_tts"
+  voice: "ru-RU-DmitryNeural"
+  language: "ru"
+  speed: 1.0
